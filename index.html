@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The True Cost of a Concert Ticket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ticketmaster<span>.</span></h1>
+        <p>An Ethical Project Simulation</p>
+    </header>
+
+    <nav class="progress-nav">
+        <div class="progress-step active">01. Concert</div>
+        <div class="progress-step">02. Queue</div>
+        <div class="progress-step">03. Pricing</div>
+        <div class="progress-step">04. Privacy</div>
+        <div class="progress-step">05. Solution</div>
+    </nav>
+
+    <main>
+        <section id="landing">
+            <div class="concert-banner">
+                <p>ENGR 350 PRESENTS</p>
+                <h2>SADIE feat. DAUIDUS</h2>
+                <p>One Night Only</p>
+            </div>
+
+            <div class="event-details">
+                <h2>SADIE feat. DAUIDUS</h2>
+                <p>Saturday, June 12, 2027 · 7:30 PM</p>
+                <p>Long Beach, California</p>
+
+                <hr>
+
+                <p>Tickets starting at</p>
+                <h2 class="price">$49.00</h2>
+
+                <button id="join-queue">
+                    Find Tickets
+                </button>
+            </div>
+        </section>
+
+<section id="queue" class="hidden">
+    <div class="queue-card">
+        <p class="queue-label">SADIE feat. DAUIDUS</p>
+
+        <h2>You're in the queue!</h2>
+        <p>There are currently</p>
+
+        <h1 id="queue-number">2,487</h1>
+
+        <p>people ahead of you</p>
+
+        <div class="progress-bar">
+            <div id="queue-progress"></div>
+        </div>
+
+        <p id="queue-message">
+            Please do not refresh this page.
+        </p>
+
+        <button id="continue-queue" disabled>
+            Waiting...
+        </button>
+    </div>
+</section>
+
+<section id="tickets" class="hidden">
+
+    <div class="ticket-heading">
+        <h2>Select Your Tickets</h2>
+        <p>SADIE feat. DAUIDUS</p>
+        <p>Saturday, June 12 · Los Angeles</p>
+    </div>
+
+    <div class="demand-alert">
+        ⚠ High Demand Event
+        <p>Ticket prices may fluctuate based on demand.</p>
+    </div>
+
+    <div class="ticket-card">
+        <span class="platinum-label">Official Platinum</span>
+
+        <h2>Section 104 · Row 12</h2>
+        <p>1 Ticket · Reserved Seating</p>
+
+        <div class="price-comparison">
+            <div>
+                <p>Advertised Starting Price</p>
+                <h3 class="original-price">$49.00</h3>
+            </div>
+
+            <div>
+                <p>Current Ticket Price</p>
+                <h2 class="current-price">$429.00</h2>
+            </div>
+        </div>
+
+        <p class="price-note">Mandatory fees included.</p>
+
+        <button id="checkout-button">
+            Continue to Checkout
+        </button>
+    </div>
+    <div class="research-insight">
+        <span class="research-label">RESEARCH FINDING 01</span>
+
+        <h3>Who actually determines ticket prices?</h3>
+
+        <p>
+            Ticketmaster states that event organizers determine
+            pricing strategies. However, the Department of Justice's
+            complaint describes Ticketmaster's Pricemaster and
+            Platinum tools, which allow prices to be adjusted
+            based on demand.
+        </p>
+
+        <a href="https://www.justice.gov/media/1370191/dl"
+           target="_blank" rel="noopener noreferrer">
+            Source: U.S. Department of Justice
+        </a>
+    </div>
+    <p class="simulation-note">
+        Fictional prices for educational demonstration only.
+    </p>
+
+</section>
+
+<section id="checkout" class="hidden">
+
+    <div class="ticket-heading">
+        <h2>Checkout</h2>
+        <p>You're almost there!</p>
+    </div>
+
+    <div class="checkout-card">
+
+        <h2>Order Summary</h2>
+
+        <div class="receipt-row">
+            <span>SADIE feat. DAUIDUS</span>
+            <span>1 Ticket</span>
+        </div>
+
+        <div class="receipt-row">
+            <span>Section 104 · Row 12</span>
+            <span>$429.00</span>
+        </div>
+
+        <hr>
+
+        <div class="receipt-row total">
+            <span>Total</span>
+            <span>$429.00</span>
+        </div>
+
+        <p class="price-note">Mandatory fees included.</p>
+
+        <button id="purchase-button">
+            Complete Simulated Purchase
+        </button>
+
+    </div>
+
+    <div id="data-receipt" class="hidden">
+
+        <h2>Wait... is that all you're paying?</h2>
+
+        <p class="data-description">
+            According to Ticketmaster's privacy policy,
+            the platform may also collect:
+        </p>
+
+        <div class="data-grid">
+
+            <div class="data-item">
+                <span>🛒</span>
+                <h3>Purchase History</h3>
+                <p>What tickets you purchase.</p>
+            </div>
+
+            <div class="data-item">
+                <span>🌐</span>
+                <h3>Browsing Activity</h3>
+                <p>How you interact with the website.</p>
+            </div>
+
+            <div class="data-item">
+                <span>📱</span>
+                <h3>Device Information</h3>
+                <p>Your device and browser details.</p>
+            </div>
+
+            <div class="data-item">
+                <span>📍</span>
+                <h3>Location Information</h3>
+                <p>Depending on your settings.</p>
+            </div>
+
+            <div class="data-item">
+                <span>💻</span>
+                <h3>IP Address</h3>
+                <p>Network-related information.</p>
+            </div>
+
+            <div class="data-item">
+                <span>👤</span>
+                <h3>Personal Information</h3>
+                <p>Account and contact details.</p>
+            </div>
+
+        </div>
+        <div class="research-insight">
+            <span class="research-label">RESEARCH FINDING 02</span>
+
+            <h3>Informational Privacy</h3>
+
+            <p>
+                Ticketmaster's privacy policy describes the
+                collection of purchase history, browsing activity,
+                device information, and other personal data.
+                Should consumers have greater control over
+                how this information is used?
+            </p>
+
+            <a href="https://help.ticketmaster.com/hc/en-us/articles/10461010882577-Ticketmaster-Privacy-Policy"
+               target="_blank" rel="noopener noreferrer">
+                Source: Ticketmaster Privacy Policy
+            </a>
+        </div>
+
+        <div class="ethical-question">
+            <h2>Are you paying with more than money?</h2>
+            <p>How much control do you have over your own data?</p>
+        </div>
+
+        <button id="redesign-button">
+            Explore a Better Alternative
+        </button>
+
+        <p class="simulation-note">
+            Source: Ticketmaster Privacy Policy.
+            This simulation does not collect personal data.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="redesign" class="hidden">
+
+    <div class="redesign-heading">
+        <p>THE ETHICAL PROJECT</p>
+        <h1>What if Ticketmaster did better?</h1>
+        <p>A proposed redesign focused on consumer transparency.</p>
+    </div>
+
+    <div class="redesign-grid">
+
+        <div class="redesign-card">
+
+            <h2>Pricing Transparency</h2>
+
+            <p>Section 104 · Row 12</p>
+
+            <div class="receipt-row">
+                <span>Illustrative base price</span>
+                <span>$49.00</span>
+            </div>
+
+            <div class="receipt-row">
+                <span>Demand-based adjustment</span>
+                <span>+$350.00</span>
+            </div>
+
+            <div class="receipt-row">
+                <span>Mandatory fees</span>
+                <span>+$30.00</span>
+            </div>
+
+            <hr>
+
+            <div class="receipt-row total">
+                <span>Total</span>
+                <span>$429.00</span>
+            </div>
+
+            <div class="explanation">
+                <h3>Why did the price increase?</h3>
+                <p>
+                    In this simulation, high demand caused
+                    the ticket price to increase.
+                </p>
+                <p>
+                    This ticket does not include additional
+                    VIP benefits.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="redesign-card">
+
+            <h2>Your Data, Your Choice</h2>
+
+            <p>
+                Choose which optional information you
+                allow us to use.
+            </p>
+
+            <div class="privacy-option">
+                <div>
+                    <h3>Essential Data</h3>
+                    <p>Required to process and deliver tickets.</p>
+                </div>
+                <input type="checkbox" checked disabled>
+            </div>
+
+            <div class="privacy-option">
+                <div>
+                    <h3>Personalized Advertising</h3>
+                    <p>Use your activity to personalize ads.</p>
+                </div>
+                <input type="checkbox" class="optional-data">
+            </div>
+
+            <div class="privacy-option">
+                <div>
+                    <h3>Browsing Analytics</h3>
+                    <p>Analyze how you interact with the website.</p>
+                </div>
+                <input type="checkbox" class="optional-data">
+            </div>
+
+            <div class="privacy-option">
+                <div>
+                    <h3>Precise Location</h3>
+                    <p>Access your location for personalization.</p>
+                </div>
+                <input type="checkbox" class="optional-data">
+            </div>
+
+            <p id="privacy-status">
+                0 of 3 optional permissions enabled.
+            </p>
+
+            <button id="save-preferences">
+                Save Privacy Preferences
+            </button>
+
+        </div>
+
+    </div>
+    <div class="research-insight">
+        <span class="research-label">RESEARCH FINDING 03</span>
+
+        <h3>Transparency is already improving.</h3>
+
+        <p>
+            In May 2025, the FTC's rule on unfair or deceptive
+            fees took effect, requiring live-event ticket sellers
+            to disclose mandatory fees upfront.
+            However, clearer fees do not necessarily explain
+            why ticket prices fluctuate.
+        </p>
+
+        <a href="https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions"
+           target="_blank" rel="noopener noreferrer">
+            Source: Federal Trade Commission
+        </a>
+    </div>
+
+    <div class="final-message">
+
+        <h2>Transparency. Privacy. Choice.</h2>
+
+        <p>
+            Dynamic pricing does not necessarily need to
+            disappear. Consumers deserve to understand
+            how prices are determined and have meaningful
+            control over our personal information.
+        </p>
+
+        <button id="restart-button">
+            Restart Experience
+        </button>
+
+    </div>
+
+    <p class="simulation-note">
+        Proposed ethical redesign. All prices and
+        adjustments are fictional.
+        No personal information is collected.
+    </p>
+
+</section>
+
+
+    </main>
+
+    <footer>
+        Educational simulation. Not affiliated with Ticketmaster.
+        All prices and events are fictional.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

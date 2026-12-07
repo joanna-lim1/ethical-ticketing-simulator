@@ -1,0 +1,519 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+header {
+    background: #026cdf;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 30px;
+    font-style: italic;
+}
+
+header p {
+    font-size: 14px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.concert-banner {
+    background: linear-gradient(
+        135deg,
+        #10102d,
+        #5735a6,
+        #026cdf
+    );
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+.concert-banner h2 {
+    font-size: 64px;
+    margin: 15px 0;
+}
+
+.concert-banner p {
+    letter-spacing: 3px;
+}
+
+.event-details {
+    background: white;
+    padding: 35px;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.event-details p {
+    margin: 12px 0;
+    color: #555;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+.price {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #026cdf;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0055b3;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    padding: 25px;
+}
+
+.hidden {
+    display: none;
+}
+
+.queue-card {
+    background: white;
+    padding: 60px 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.queue-label {
+    color: #026cdf;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.queue-card h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#queue-number {
+    font-size: 80px;
+    color: #026cdf;
+    margin: 20px 0;
+}
+
+.queue-card p {
+    color: #555;
+}
+
+.progress-bar {
+    background: #e5e7eb;
+    height: 12px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 35px auto;
+    overflow: hidden;
+}
+
+#queue-progress {
+    background: #026cdf;
+    height: 100%;
+    width: 0%;
+    transition: width 0.5s ease;
+}
+
+#continue-queue {
+    margin-top: 30px;
+}
+
+button:disabled {
+    background: #b8c0cc;
+    cursor: not-allowed;
+}
+
+.ticket-heading {
+    margin-bottom: 25px;
+}
+
+.ticket-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.ticket-heading p {
+    color: #666;
+    margin: 5px 0;
+}
+
+.demand-alert {
+    background: #fff4dc;
+    border-left: 5px solid #e8a317;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.demand-alert p {
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 8px;
+}
+
+.ticket-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.platinum-label {
+    display: inline-block;
+    background: #eee7ff;
+    color: #6741b5;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.ticket-card p {
+    color: #666;
+    margin-top: 10px;
+}
+
+.price-comparison {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin: 35px 0;
+    padding: 25px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.original-price {
+    font-size: 28px;
+    color: #777;
+    margin-top: 10px;
+}
+
+.current-price {
+    font-size: 48px;
+    color: #d32f2f;
+    margin-top: 10px;
+}
+
+.price-note {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.simulation-note {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.checkout-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.checkout-card h2 {
+    margin-bottom: 25px;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.total {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#data-receipt {
+    margin-top: 35px;
+}
+
+#data-receipt > h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.data-description {
+    color: #555;
+    line-height: 1.6;
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.data-item {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.data-item:hover {
+    transform: translateY(-4px);
+}
+
+.data-item span {
+    font-size: 32px;
+}
+
+.data-item h3 {
+    margin: 12px 0;
+}
+
+.data-item p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.ethical-question {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.ethical-question h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.ethical-question p {
+    color: #ccd6e8;
+}
+
+.redesign-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.redesign-heading h1 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.redesign-heading p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.redesign-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.redesign-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.redesign-card h2 {
+    margin-bottom: 20px;
+}
+
+.redesign-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+.explanation {
+    background: #e8f2ff;
+    border-left: 4px solid #026cdf;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+
+.explanation h3 {
+    color: #026cdf;
+    margin-bottom: 12px;
+}
+
+.explanation p {
+    margin-bottom: 8px;
+}
+
+.privacy-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.privacy-option h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.privacy-option p {
+    font-size: 13px;
+}
+
+.privacy-option input {
+    width: 22px;
+    height: 22px;
+    accent-color: #026cdf;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#privacy-status {
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+#save-preferences {
+    width: 100%;
+}
+
+.final-message {
+    background: #101d35;
+    color: white;
+    padding: 45px;
+    text-align: center;
+    border-radius: 12px;
+    margin-top: 35px;
+}
+
+.final-message h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.final-message p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+    color: #ccd6e8;
+}
+
+#restart-button {
+    background: white;
+    color: #101d35;
+}
+
+#restart-button:hover {
+    background: #e8f2ff;
+}
+
+.progress-nav {
+    display: flex;
+    justify-content: center;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    padding: 0 20px;
+}
+
+.progress-step {
+    padding: 18px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #999;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.progress-step.active {
+    color: #026cdf;
+    border-bottom: 3px solid #026cdf;
+}
+
+.progress-step.completed {
+    color: #026cdf;
+}
+
+.research-insight {
+    background: #eef5ff;
+    border-left: 4px solid #026cdf;
+    border-radius: 6px;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.research-label {
+    color: #026cdf;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.research-insight h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.research-insight p {
+    color: #45546a;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.research-insight a {
+    color: #026cdf;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.research-insight a:hover {
+    text-decoration: underline;
+}
